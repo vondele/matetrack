@@ -2796,6 +2796,7 @@
  "969982406ce85e38b88d15768ae2d3ee31fe82bb": "Merge good and bad quiets",
  "9699f4f79ae9bb193c1f74adf53886a1a56f8a91": "Fix the alignment of the transformer buffer",
  "96ac85b3196ed7369a91a0852da0adcaf05a04b3": "Improve endgame KBN vs K (#1877)",
+ "96b1f64ec4b4bf725e6e5443fe99d14bac003f81": "Reduce depth after a near-miss null move search",
  "96b6c0b36f28f0ef5fa58f48405db710542521df": "Remove some conditions at PV improvement reduction",
  "96c3a1f2eca1dfb96fdddc03630e6d984c358a2b": "Mix search stats with evaluation",
  "96e36a789708164b14c873cdb2e0acac9aca57e7": "Explicitly defaulted and deleted members",
