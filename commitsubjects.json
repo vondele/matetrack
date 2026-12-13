@@ -532,6 +532,7 @@
  "1f9404434dcfd1013e20266a79dfed5d0271294a": "Simplify picking of evasion moves",
  "1f9af9966fd5be2aefd33ab99d1cb07b8415c3d1": "Simplify futility pruning term",
  "1fb4dc2e0f0dbeddff889bcd75466e4be4fe1ad6": "Enable syzygy in the matetrack action",
+ "1fc0bfe23df30090fbd45b21d2aa0970cabafae3": " Simplify is_pv condition checks after TT probe",
  "1fd020a8ba98a95775639cdebd19e3592b767eb3": "Use move_pawns() in Pawns::probe",
  "1fdf1f1ff5800bd8b1b1c33fc281b9731d40583d": "Simplify endgame factor for opposite colored bishops",
  "1fe562fdf32c153f82929660197f8b97469f76b4": "Simplify the improving flag calculation",
