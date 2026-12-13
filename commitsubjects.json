@@ -3614,6 +3614,7 @@
  "c228f3196ae9965250f317c8784012c2485228c4": "Introduce post-lmr extensions",
  "c243cd5f4a8a2cd37896eff1dbc705bc69aade1f": "Variable tuning",
  "c2500b116523ed61946ed512067bc9060f3f2e36": "Add Prerelease Notes",
+ "c256bd0873f1ab708fc8b88eea32d3818c431ff4": "Share one Homebrew cache between the jobs of the same architecture",
  "c25d4c4887dbc23395afef59e24a520c5d12ab52": "Tuning classical and NNUE scaling terms",
  "c2611efe5c317969b583a5ff81352439f905e722": "Move history code to a separate header",
  "c27c1747e3956bc3048ceb1ced00802bda0ec86d": "qsearch: prevent bestValue from going down",
