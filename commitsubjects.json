@@ -2466,6 +2466,7 @@
  "84dabe5982dab5ee65770eeb77c4f966db9514f8": "Simplify pawn threats and merge into ThreatenedByPawn[]",
  "84e2f3851d5465a5dfd08a65bde72d555832a2a1": "Introduce a constant for ValueList size in search()",
  "84e97a38a3966a38add0f3b07bd011fa707ec5be": "Remove the unused enum ScaleFactor",
+ "84eda064146c63fa3b75464ad423d6bffce4d659": "Remove dead function PP_3Wide::make_index",
  "84f3bf594d323ac4fcaac0b6681edcdf2f9da70f": "No voting for TB loss / mate.",
  "84f3e867903f62480c33243dd0ecbffd342796fc": "Add NNUE evaluation",
  "852330ee5060e42a42c1cddd85b82e28d09f4229": "update cuckoo link",
