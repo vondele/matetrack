@@ -2126,6 +2126,7 @@
  "7316ef4e86a7a4fcb1bfb909369dc35860a79e3d": "Reject oversized Syzygy symbol tables",
  "731ad9bbc3332cb7c73ef9aa8797e38c9deee452": "Simplify `adjust_key50` template",
  "732323178680bddd3e45d43b3a5da1990133e723": "Tweak Mobility Area",
+ "7323f328d1391becfb92c4e855c88aa68ce1d9f1": "Simplify Stockfish installation on Android",
  "732aa34e3dec39de9c80a07f6ecba7cb0569b95e": "Fix memory access in Search::clear()",
  "734315ff3099564c80737ad2be8121008870d28b": "Remove precomputed SquareBB",
  "73475b198d3fd79b2a23972f4260d17b582e0cce": "Remove prefetching in Position::do_null_move",
