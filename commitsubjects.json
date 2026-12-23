@@ -820,6 +820,7 @@
  "2e11388581aca5232b54437a4338012bcf7a5ff7": "Retire lever (#1378)",
  "2e1369d0302a87d570e509af7041a1be22b836a0": "Fix TT write in MultiPV case.",
  "2e21aba8d937bdf5eb0eedeac99ac2c2553e9d0d": "Count passed pawns in asymmetry measure",
+ "2e257a71883ec9357254bf945ce17a076ae23d29": "Bump APK version",
  "2e2865d34b6767e60ea55277bc6b1d642795ecc3": "Fix build error on OSX",
  "2e2d2778fcae019f8cf53acedd5cb7b5a44696fb": "increase futility value when capturing last moved piece",
  "2e45447957a85a4863d695d5323265e8e2bb63e1": "Add Trevis CI support",
